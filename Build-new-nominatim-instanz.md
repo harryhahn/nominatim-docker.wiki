@@ -1,5 +1,5 @@
 Zuerst die Dateien in ein Verzeichnis zb > nominatim8181 kopieren. Quelle ist das Github Repository
-Diese Dateien entsprechend anpassen
+Diese Dateien entsprechend anpassen zb den name port ...
 > Dockerfile
 	
 > docker-entrypoint.sh
@@ -13,7 +13,7 @@ Dann das Image bauen mit
 
 > docker build -t harryhahn/nominatim8181 .
 
-Das folgende  docker-compose file anpassen:
+Das folgende  docker-compose file anpassen: (container name port ...)
 
   `version: '3.3'`  
   `services:`  
