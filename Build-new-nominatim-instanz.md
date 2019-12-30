@@ -25,5 +25,5 @@ Das folgende  docker-compose file anpassen: (container name port ...)
         `container_name: nominatim8181`  
         `image: harryhahn/nominatim8181:latest`  
         
-docker-compose up 
+> docker-compose up  
 ausführen
