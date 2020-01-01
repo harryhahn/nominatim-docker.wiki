@@ -9,7 +9,7 @@ Diese Dateien entsprechend anpassen zb den name port ...
 > nominatim.conf	
 
 
-Dann das Image bauen mit
+Dann das Image bauen mit !! den PUNKT am ende nicht vergessen
 
 > docker build -t harryhahn/nominatim8181 .
 
