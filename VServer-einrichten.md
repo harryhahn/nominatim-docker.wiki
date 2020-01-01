@@ -4,5 +4,10 @@
 > sudo passwd root 
 
 ### neuer Benutzer harryhahn anlegen  
-> 
+als root:  
+> adduser user group  
+> adduser harryhahn root  
 
+### nano installieren  
+> apt-get update  
+> apt-get install nano nominatim root  
